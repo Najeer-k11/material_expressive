@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.1
+
+* The source repository moved to [github.com/softpixel-in/material_expressive](https://github.com/softpixel-in/material_expressive). No code changes.
+
 ## 0.10.0
 
 ### API consistency pass
