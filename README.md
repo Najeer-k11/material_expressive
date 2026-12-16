@@ -450,3 +450,5 @@ Scaffold(endDrawer: ExpressiveTokenInspector())
 ## License
 
 MIT
+
+Made by [softpixel](https://softpixel.in), an app and web studio in Hyderabad.
