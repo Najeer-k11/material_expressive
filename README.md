@@ -7,7 +7,7 @@ This is not a widget library. It's a design system that enhances Flutter's exist
 Inspired by Google's M3 Expressive redesign announced at I/O 2025.
 
 <p align="center">
-  <a href="https://github.com/softpixel-in/material_expressive">
+  <a href="https://github.com/Najeer-k11/material_expressive">
     <img src="demo/widget_demo.svg" width="80%" alt="Material Expressive Widget Demo" />
   </a>
 </p>
@@ -451,4 +451,4 @@ Scaffold(endDrawer: ExpressiveTokenInspector())
 
 MIT
 
-Made by [softpixel](https://softpixel.in), an app and web studio in Hyderabad.
+Made by [Najeer](https://github.com/Najeer-k11).

@@ -2,7 +2,7 @@
 
 ## 0.10.1
 
-* The source repository moved to [github.com/softpixel-in/material_expressive](https://github.com/softpixel-in/material_expressive). No code changes.
+* The source repository moved to [github.com/Najeer-k11/material_expressive](https://github.com/Najeer-k11/material_expressive). No code changes.
 
 ## 0.10.0
 

@@ -1,9 +1,9 @@
 name: material_expressive
 description: A complete expressive design system for Flutter — tokens, motion, shapes, theme generation, adaptive layouts, loading indicators, animated icons, and components.
 version: 0.10.1
-homepage: https://github.com/softpixel-in/material_expressive
-repository: https://github.com/softpixel-in/material_expressive
-issue_tracker: https://github.com/softpixel-in/material_expressive/issues
+homepage: https://github.com/Najeer-k11/material_expressive
+repository: https://github.com/Najeer-k11/material_expressive
+issue_tracker: https://github.com/Najeer-k11/material_expressive/issues
 
 environment:
   sdk: ^3.13.0
